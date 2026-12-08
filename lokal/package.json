@@ -1,0 +1,6 @@
+{
+  "name": "dapur-kita-demo-lokal",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "dependencies": { "better-auth": "1.6.23" }
+}
